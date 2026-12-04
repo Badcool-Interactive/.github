@@ -1,25 +1,25 @@
 ![Badcool Interactive](./studio-banner.svg)
 
-**Independent game studio · Athens, Greece**
-
-Badcool Interactive makes story-driven games with atmospheric worlds and expressive sound. Our first game follows a little courier robot across Europe.
-
-## KAVI: Letters to Lia
-
-**2D narrative adventure · In development · Built with Godot**
+# KAVI: Letters to Lia
 
 *A little robot. A long road. One letter that has to arrive.*
 
-Kavi is carrying a letter to Lia. Between them are the sea cliffs of the Amber Shore, the lanterns of Lanternwood, the rivers of Mirrorwater, and the snowy peaks of Starfall Heights.
+**[▶ Play in Browser](https://badcool-interactive.github.io/KAVI-Letters-To-Lia/)** · [Source & releases](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia)
 
-**[Play in Browser ↗](https://badcool-interactive.github.io/KAVI-Letters-To-Lia/)** · [Explore the repository](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia)
+![Kavi on the Amber Shore at sunset, with a temple and windmills across the water](./media/amber-shore.jpg)
 
-Try the runner gameplay and Scenic View in the current browser build. The story is still in development.
+*The Amber Shore, Greece. Captured in KAVI.*
 
-![KAVI gameplay across the Amber Shore, Lanternwood, Mirrorwater, and Starfall Heights](https://raw.githubusercontent.com/Badcool-Interactive/KAVI-Letters-To-Lia/main/docs/media/countries.jpg)
+Kavi is a little courier robot carrying a letter to Lia. His route follows sea cliffs, lantern-lit forests, the Danube, and mountain trails under the aurora. Start the run on the Amber Shore or explore the route without obstacles in Scenic View.
 
-*Gameplay from KAVI’s four regions, starting with the Amber Shore in Greece.*
+**2D narrative adventure · In development · Built with Godot**
+
+## Along the route
+
+![Three KAVI gameplay stills showing Lanternwood, Kavi jumping a fruit cart, and snowy Starfall Heights](./media/kavi-gallery.jpg)
+
+*Lanternwood by moonlight · A fruit cart on the Amber Shore · The aurora over Starfall Heights*
 
 ---
 
-Founded by [BADCOOL](https://github.com/Badcool-Dev), an independent game developer based in Athens, Greece.
+**Badcool Interactive** is an independent game studio in Athens, Greece, founded by [BADCOOL](https://github.com/Badcool-Dev).
