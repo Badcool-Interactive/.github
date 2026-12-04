@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="384" viewBox="0 0 1440 384" role="img" aria-labelledby="title">
+  <title id="title">Badcool Interactive</title>
+  <defs>
+    <radialGradient id="base" cx="50%" cy="3%" r="87%">
+      <stop stop-color="#29303d"/>
+      <stop offset="1" stop-color="#0d0f15"/>
+    </radialGradient>
+    <linearGradient id="line">
+      <stop stop-color="#657487" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#a4b2c5"/>
+      <stop offset="1" stop-color="#657487" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1438" height="382" rx="19" fill="url(#base)" stroke="#3a4453" stroke-width="2"/>
+  <path d="M42 114V42h162m1032 0h162v72M42 270v72h162m1032 0h162v-72" fill="none" stroke="#4b5668" stroke-width="2"/>
+  <path d="M246 101h948M246 286h948" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+  <text x="725" y="205" text-anchor="middle" fill="#f2f5fb" font-family="Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="10">BADCOOL</text>
+  <text x="729" y="252" text-anchor="middle" fill="#b9c6d9" font-family="Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="18">INTERACTIVE</text>
+</svg>
