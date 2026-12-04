@@ -1,67 +1,25 @@
+![Badcool Interactive](./studio-banner.svg)
 
-<div align="center">
+**Independent game studio · Athens, Greece**
 
-# B A D C O O L
-### I N T E R A C T I V E
+Badcool Interactive makes story-driven games with atmospheric worlds and expressive sound. Our first game follows a little courier robot across Europe.
 
-**INDEPENDENT GAME DEVELOPMENT STUDIO**
+## KAVI: Letters to Lia
 
-*Worlds to explore. Stories to remember.*
+**2D narrative adventure · In development · Built with Godot**
 
-Athens, Greece
+*A little robot. A long road. One letter that has to arrive.*
 
-</div>
+Kavi is carrying a letter to Lia. Between them are the sea cliffs of the Amber Shore, the lanterns of Lanternwood, the rivers of Mirrorwater, and the snowy peaks of Starfall Heights.
 
----
+**[Play in Browser ↗](https://badcool-interactive.github.io/KAVI-Letters-To-Lia/)** · [Explore the repository](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia)
 
-## About the Studio
+Try the runner gameplay and Scenic View in the current browser build. The story is still in development.
 
-Badcool Interactive is an independent game development studio focused on atmospheric worlds, meaningful storytelling and memorable gameplay experiences.
+![KAVI gameplay across the Amber Shore, Lanternwood, Mirrorwater, and Starfall Heights](https://raw.githubusercontent.com/Badcool-Interactive/KAVI-Letters-To-Lia/main/docs/media/countries.jpg)
 
-We combine creativity, technology and thoughtful design to build games with personality, purpose and heart.
-
----
-
-## Our Games
-
-### KAVI: Letters to Lia
-
-**In Development · Narrative Adventure**
-
-A little robot. A distant heart. An unforgettable journey.
-
-An atmospheric 2D adventure following a small courier robot on a journey across Europe, exploring connection, distance and the meaning of love.
-
-[Explore the project →](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia)
+*Gameplay from KAVI’s four regions, starting with the Amber Shore in Greece.*
 
 ---
 
-## Our Philosophy
-
-- Meaningful storytelling
-- Atmospheric worldbuilding
-- Thoughtful gameplay
-- Continuous experimentation
-- Quality over quantity
-
----
-
-## Technology
-
-Our development focuses on Godot Engine, creative programming, visual design and handcrafted interactive experiences.
-
----
-
-## Behind the Studio
-
-Founded by [BADCOOL](https://github.com/Badcool-Dev), an independent developer and IT technician based in Athens, Greece.
-
----
-
-<div align="center">
-
-**BADCOOL INTERACTIVE**
-
-*Independent by design. Creative by nature.*
-
-</div>
+Founded by [BADCOOL](https://github.com/Badcool-Dev), an independent game developer based in Athens, Greece.
