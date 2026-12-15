@@ -1,15 +1,19 @@
 ![Badcool Interactive](./studio-banner.svg)
 
-# Worlds to explore. Stories to remember.
+We’re an independent game studio in Athens, Greece, founded by [BADCOOL](https://github.com/Badcool-Dev). Our games start with places we want to explore and characters we want to get home safely.
 
-**Badcool Interactive** is an independent game studio in Athens, Greece, founded by [BADCOOL](https://github.com/Badcool-Dev).
+## KAVI · Letters to Lia
 
-We make games with a strong sense of place. We care about how a world sounds, how it feels to move through, and what its characters leave with you after the game ends.
+A tiny courier robot, one letter and a long road across Europe. Hop over carts on the Greek coast, glide through lantern forests and bring quiet signal towers back to life.
 
-## Games
+[**▶ Play in your browser**](https://badcool-interactive.github.io/KAVI-Letters-To-Lia/) · [**Download the game**](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia/releases/latest) · [**Report a bug**](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia/issues/new?template=bug_report.yml)
 
-### KAVI: Letters to Lia
+[![Kavi on the Amber Shore in Greece](./media/amber-shore.jpg)](https://badcool-interactive.github.io/KAVI-Letters-To-Lia/)
 
-A 2D narrative adventure in development. Follow a little courier robot across Europe as he carries a letter to Lia.
+*The Amber Shore, where Kavi’s journey begins.*
 
-[Play in Browser](https://badcool-interactive.github.io/KAVI-Letters-To-Lia/) · [Screenshots, source, and releases](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia)
+Play Story at your own pace, try a new Daily Relay or settle into Scenic View. KAVI supports English, Ελληνικά, Български and Română.
+
+**Free on Windows, Linux, Android and the web.** No accounts, ads or tracking.
+
+[See the game and screenshots](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia) · [Suggest an idea](https://github.com/Badcool-Interactive/KAVI-Letters-To-Lia/issues/new?template=feature_request.yml) · [Meet the developer](https://github.com/Badcool-Dev)
